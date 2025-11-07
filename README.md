@@ -1,4 +1,4 @@
-#  Adidas Sales Dashboard (Excel Project)
+#  Adidas Sales Dashboard 
 
 <img width="1235" height="736" alt="Screenshot 2025-11-06 163937" src="https://github.com/user-attachments/assets/30dc2c00-d593-4369-92bd-46f9297b6b05" />
 
