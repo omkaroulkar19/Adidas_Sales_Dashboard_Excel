@@ -1,5 +1,8 @@
 #  Adidas Sales Dashboard (Excel Project)
 
+<img width="1235" height="736" alt="Screenshot 2025-11-06 163937" src="https://github.com/user-attachments/assets/30dc2c00-d593-4369-92bd-46f9297b6b05" />
+
+
 ## 📘 Project Overview
 The **Adidas Sales Dashboard** is a data visualization project built in **Microsoft Excel**.  
 It provides insights into sales performance, regional trends, retailer profits, and product performance using interactive visualizations and KPIs.
@@ -64,5 +67,3 @@ The dashboard includes:
 
 ---
 
-## ⭐ Project Preview
-<img width="1235" height="736" alt="Screenshot 2025-11-06 163937" src="https://github.com/user-attachments/assets/30dc2c00-d593-4369-92bd-46f9297b6b05" />
