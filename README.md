@@ -1,4 +1,4 @@
-# 🏀 Adidas Sales Dashboard (Excel Project)
+#  Adidas Sales Dashboard (Excel Project)
 
 ## 📘 Project Overview
 The **Adidas Sales Dashboard** is a data visualization project built in **Microsoft Excel**.  
